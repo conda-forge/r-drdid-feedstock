@@ -3,7 +3,7 @@
 
 package:
   name: r-drdid
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 10fe8fb5fa67579846862ee780898c3e8b5cb387060899e4c06055374fbed8ff
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
